@@ -1,0 +1,13 @@
+[package]
+name = "cicd-posture-check-rust"
+version = "0.1.0"
+edition = "2021"
+description = "CI/CD compromise posture checker. Rust port of the OVIA Python checker, one self contained binary, local only."
+license = "LicenseRef-OVIA"
+
+[[bin]]
+name = "cicd-posture-check"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
